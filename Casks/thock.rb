@@ -12,10 +12,6 @@ cask "thock" do
   app "Thock.app"
   binary "thock-cli"
 
-  postflight_steps do
-    run "xattr",
-        args: ["-cr", "{{appdir}}/Thock.app"]
-  end
 
   caveats <<~EOS
     Happy thocking!
